@@ -6,7 +6,10 @@ Pythonで迷路を生成し、入口から出口までの最短経路を表示�
 
 ## 実行画面
 
-<img src="docs/images/kruskal_path.png" width="400" alt="Kruskal法で生成した迷路。緑の入口から赤の出口までの最短経路を黄色で表示">
+| Kruskal (shortest path) | DFS (cyan walls) | Prim (pink walls) |
+|---|---|---|
+| ![kruskal](docs/images/kruskal_path.png) | ![dfs](docs/images/dfs_path_cyan.png) | ![prim](docs/images/prim_pink.png) |
+
 
 緑が入口、赤が出口、黄色が最短経路です。中央の「42」は通れません。
 
