@@ -2,6 +2,8 @@
 
 # A-Maze-ing
 
+**[日本語版ポートフォリオ｜担当範囲・設計・実行画面](PORTFOLIO_JA.md)**
+
 > **Note:** The graphical renderer relies on the MiniLibX package
 > provided for the 42 Linux environment and is not supported on macOS.
 
